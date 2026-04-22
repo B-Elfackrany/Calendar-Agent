@@ -1,0 +1,30 @@
+node_modules/
+dist/
+build/
+.turbo/
+
+# env
+.env
+.env.*
+!.env.example
+
+# logs
+*.log
+npm-debug.log*
+
+# editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# test
+coverage/
+
+# sqlite (M4)
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+data/

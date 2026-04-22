@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(netstat -ano)",
+      "Bash(taskkill //F //PID 53860)",
+      "Bash(curl -s https://openrouter.ai/api/v1/models)",
+      "Bash(node -e ' *)"
+    ]
+  }
+}

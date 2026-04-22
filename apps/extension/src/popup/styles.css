@@ -1,0 +1,122 @@
+:root {
+  color-scheme: light dark;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+html, body {
+  margin: 0;
+  background: #0f1115;
+  color: #e7e9ee;
+}
+
+body {
+  width: 420px;
+  min-height: 480px;
+}
+
+.popup {
+  padding: 14px 14px 18px;
+}
+
+h1 {
+  font-size: 15px;
+  margin: 0 0 4px;
+}
+
+textarea {
+  width: 100%;
+  min-height: 120px;
+  background: #161a22;
+  color: #e7e9ee;
+  border: 1px solid #2a2f3c;
+  border-radius: 8px;
+  padding: 10px;
+  font: inherit;
+  resize: vertical;
+  box-sizing: border-box;
+}
+
+button {
+  font: inherit;
+  background: #3b82f6;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.5; cursor: not-allowed; }
+button.secondary { background: #2a2f3c; }
+
+.row { display: flex; gap: 10px; align-items: center; margin-top: 12px; }
+
+.card {
+  margin-top: 14px;
+  background: #161a22;
+  border: 1px solid #2a2f3c;
+  border-radius: 12px;
+  padding: 14px;
+}
+
+.card h2 { margin: 0 0 10px; font-size: 14px; }
+
+.field { margin-bottom: 8px; display: flex; flex-direction: column; gap: 3px; }
+.field label { font-size: 11px; color: #8a92a6; }
+.field input, .field select, .field textarea {
+  background: #0f1115;
+  color: #e7e9ee;
+  border: 1px solid #2a2f3c;
+  border-radius: 6px;
+  padding: 6px 8px;
+  font: inherit;
+}
+.field textarea { min-height: 60px; resize: vertical; }
+
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+
+.pill {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.pill.green { background: #144d2a; color: #9ef0b8; }
+.pill.amber { background: #4d3a14; color: #f0d09e; }
+.pill.red { background: #4d1414; color: #f09e9e; }
+
+.warning-list, .blocker-list { padding-left: 18px; margin: 6px 0 0; }
+.warning-list li { color: #f0d09e; }
+.blocker-list li { color: #f09e9e; }
+
+.note { color: #8a92a6; font-size: 11px; }
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.link { color: #7fb6ff; }
+
+.muted { color: #8a92a6; font-size: 11px; margin-top: 8px; }
+
+.success {
+  margin-top: 14px;
+  padding: 10px;
+  background: #0f2a18;
+  border: 1px solid #144d2a;
+  border-radius: 8px;
+}
+
+.error {
+  margin-top: 14px;
+  padding: 10px;
+  background: #2a0f0f;
+  border: 1px solid #4d1414;
+  border-radius: 8px;
+  color: #f0b4b4;
+}

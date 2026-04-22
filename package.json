@@ -1,0 +1,25 @@
+{
+  "name": "calendar-agent",
+  "private": true,
+  "version": "0.0.0",
+  "description": "Paste raw text, get a Google Calendar event. Monorepo.",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=20.11"
+  },
+  "scripts": {
+    "dev:api": "npm run dev -w @calendar-agent/api",
+    "dev:web": "npm run dev -w @calendar-agent/web",
+    "dev:ext": "npm run dev -w @calendar-agent/extension",
+    "build": "npm run build --workspaces --if-present",
+    "build:ext": "npm run build -w @calendar-agent/extension",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

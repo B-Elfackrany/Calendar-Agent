@@ -1,0 +1,1 @@
+{"root":["./src/background.ts","./src/popup/popup.tsx","./src/popup/reviewcard.tsx","./src/popup/api.ts","./src/popup/main.tsx","./manifest.config.ts"],"version":"5.9.3"}
